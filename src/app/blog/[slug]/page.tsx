@@ -143,6 +143,16 @@ export default function BlogPostPage({ params }: PageProps) {
           </header>
 
           <div className="p-8 md:p-12">
+            {typeof content === "object" && content.heroImage && !content.html.includes(content.heroImage) && (
+              <figure className="mb-8">
+                {/* eslint-disable-next-line @next/next/no-img-element */}
+                <img
+                  src={content.heroImage}
+                  alt={content.imageAlt || post.title}
+                  className="w-full h-auto rounded-2xl shadow-md border border-border"
+                />
+              </figure>
+            )}
             <div
               className="prose prose-slate dark:prose-invert prose-lg max-w-none prose-headings:font-heading prose-headings:font-bold prose-a:text-primary hover:prose-a:underline prose-img:rounded-xl"
               dangerouslySetInnerHTML={{ __html: typeof content === "string" ? content : content.html }}

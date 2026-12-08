@@ -1154,8 +1154,8 @@ ollama run deepseek-r1:32b
     `,
   },
   "jwt-debugging-guide-security-best-practices": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/jwt-debugging-security-2026.jpg",
+    imageAlt: "Three-part glowing JWT token segments protected by a metallic cybersecurity lock",
     relatedIds: [
       "unix-epoch-timestamp-guide-conversions-and-timezones",
       "vibe-coding-guide-tools-and-best-practices-2026",
@@ -1353,8 +1353,8 @@ export function verifyUserToken(token: string): DecodedUserToken {
 </ul>`,
   },
   "unix-epoch-timestamp-guide-conversions-and-timezones": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/unix-epoch-timestamp-guide.jpg",
+    imageAlt: "Brushed titanium digital chronometer displaying 1970-01-01 Unix Epoch UTC and global timezone rings",
     relatedIds: [
       "jwt-debugging-guide-security-best-practices",
       "top-productivity-tools-2026",
@@ -1516,8 +1516,8 @@ print(int(parsed_dt.timestamp()))  # 1795000000</code></pre>
 </ul>`,
   },
   "cgpa-to-percentage-conversion-guide": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/cgpa-to-percentage-guide.jpg",
+    imageAlt: "Bright student desk with laptop showing CGPA to percentage academic grade curves and graduation cap",
     relatedIds: [
       "essential-skills-that-make-you-more-employable-2026",
       "build-resume-with-no-work-experience",
@@ -1811,8 +1811,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
 <p>If your university has not published an official conversion equation and does not print a formula on the grade card, the standard guidelines issued by the All India Council for Technical Education (AICTE) recommend: <code>Percentage = (CGPA - 0.75) × 10</code>. Alternatively, request an official CGPA-to-Percentage conversion letter from your University Registrar or Controller of Examinations.</p>`,
   },
   "how-to-compress-pdf-for-government-and-job-portals": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/pdf-compression-government-portals.jpg",
+    imageAlt: "3D isometric stack of PDF pages passing through an emerald compression funnel into a verified compact file",
     relatedIds: [
       "essential-skills-that-make-you-more-employable-2026",
       "practical-ways-to-save-money-low-salary",
@@ -1933,8 +1933,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
     `,
   },
   "vibe-coding-guide-tools-and-best-practices-2026": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/vibe-coding-guide-2026.jpg",
+    imageAlt: "Modern developer workstation at dusk with dual monitors displaying AI code architecture nodes",
     relatedIds: [
       "ai-skills-everyone-should-learn-2026",
       "top-productivity-tools-2026",
@@ -2029,8 +2029,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
 `,
   },
   "essential-skills-that-make-you-more-employable-2026": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/essential-skills-employable-2026.jpg",
+    imageAlt: "Professionals collaborating around a sunlit modern conference table reviewing data charts on a tablet",
     relatedIds: [],
     html: `
 <h2>Introduction</h2>
@@ -2110,8 +2110,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
 `
   },
   "practical-ways-to-save-money-low-salary": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/save-money-low-salary-guide.svg",
+    imageAlt: "Growing emerald savings bars and gold coin stacks illustrating practical saving strategies on a low salary",
     relatedIds: [],
     html: `
 <h2>Introduction</h2>
@@ -2182,8 +2182,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
 `
   },
   "learn-new-skills-faster-80-20-rule": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/learn-skills-faster-80-20-rule.svg",
+    imageAlt: "Golden 20 percent Pareto arc driving an exponential 80 percent skill growth bar chart",
     relatedIds: [],
     html: `
 <p>Have you ever tried learning something new but felt overwhelmed by too much information?</p>
@@ -2248,8 +2248,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
 `
   },
   "why-brain-prefers-short-videos-over-studying": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/why-brain-prefers-short-videos.svg",
+    imageAlt: "Illustration contrasting a bright short-video smartphone screen with an open study textbook",
     relatedIds: [],
     html: `
 <p>Have you ever opened YouTube Shorts or Instagram Reels for five minutes, only to realise that an hour has passed?</p>
@@ -2303,8 +2303,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
 `
   },
   "protect-personal-data-online": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/protect-personal-data-online.svg",
+    imageAlt: "Sapphire cryptographic security shield and padlock protecting personal online data",
     relatedIds: [],
     html: `
 <p>Think about how much personal information you share online every day.</p>
@@ -2555,8 +2555,8 @@ Percentage = (8.0 × 10) - 7.5 = 80 - 7.5 = <strong>72.50%</strong>.</p>
 `
   },
   "build-resume-with-no-work-experience": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/build-resume-no-experience.svg",
+    imageAlt: "Clean modern resume layout highlighting skills, projects, and verified achievements",
     relatedIds: [],
     html: `
 <p>One of the most frustrating situations for a fresher is seeing the same requirement everywhere:</p>
@@ -2815,8 +2815,8 @@ YourName_Resume.pdf</p>
 `
   },
   "ai-skills-everyone-should-learn-2026": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/ai-skills-everyone-should-learn-2026.svg",
+    imageAlt: "Glowing neural AI core connected to practical skill nodes for prompt design, automation, and verification",
     relatedIds: [],
     html: `
 <p>Artificial intelligence is no longer limited to programmers, researchers or technology companies.</p>
@@ -3031,8 +3031,8 @@ YourName_Resume.pdf</p>
 `
   },
   "emergency-fund-how-much-to-save": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/emergency-fund-savings-guide.jpg",
+    imageAlt: "3D emerald protective umbrella shielding a miniature house and gold savings vault from storm clouds",
     relatedIds: [],
     html: `
 <p>Imagine these situations.</p>
@@ -3281,8 +3281,8 @@ This article provides general financial education, not personalized financial, i
 `
   },
   "identify-ai-generated-scams-and-deepfake-videos": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/identify-ai-scams-deepfakes.jpg",
+    imageAlt: "Split digital portrait revealing biometric wireframe mesh and cybersecurity alert shield for deepfake detection",
     relatedIds: [
       "protect-personal-data-online",
       "ai-skills-everyone-should-learn-2026",
@@ -3349,8 +3349,8 @@ This article provides general financial education, not personalized financial, i
 `,
   },
   "why-you-feel-busy-but-accomplish-nothing": {
-    heroImage: "",
-    imageAlt: "",
+    heroImage: "/images/blog/why-you-feel-busy-productivity.jpg",
+    imageAlt: "Overhead flat-lay desk transitioning from cluttered sticky notes to a calm prioritized notebook and hourglass",
     relatedIds: [],
     html: `
 <p>Have you ever experienced this?</p>

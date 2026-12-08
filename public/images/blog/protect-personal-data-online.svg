@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 675" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1200" y2="675" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#020617"/>
+      <stop offset="55%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#172554"/>
+    </linearGradient>
+    <linearGradient id="shield" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="675" fill="url(#bg)"/>
+  <circle cx="600" cy="337" r="250" fill="#2563eb" opacity="0.16"/>
+  <g stroke="#38bdf8" stroke-opacity="0.12" stroke-width="1.5">
+    <circle cx="600" cy="337" r="175"/>
+    <circle cx="600" cy="337" r="245"/>
+    <circle cx="600" cy="337" r="315"/>
+  </g>
+  <!-- Shield -->
+  <path d="M600 130 L770 198 V340 C770 445 695 522 600 560 C505 522 430 445 430 340 V198 L600 130 Z" fill="#0f172a" stroke="url(#shield)" stroke-width="8"/>
+  <path d="M600 165 L735 220 V335 C735 422 674 486 600 518 C526 486 465 422 465 335 V220 L600 165 Z" fill="#1e3a8a" fill-opacity="0.4"/>
+  <!-- Padlock inside Shield -->
+  <rect x="550" y="320" width="100" height="82" rx="14" fill="#38bdf8"/>
+  <path d="M570 320 V290 C570 273 583 260 600 260 C617 260 630 273 630 290 V320" stroke="#e0f2fe" stroke-width="12" stroke-linecap="round"/>
+  <circle cx="600" cy="355" r="10" fill="#0f172a"/>
+  <rect x="596" y="360" width="8" height="18" rx="4" fill="#0f172a"/>
+</svg>
