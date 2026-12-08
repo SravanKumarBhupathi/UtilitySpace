@@ -2,6 +2,24 @@ import { Article } from "./types";
 
 export const blogPosts: Article[] = [
   {
+    id: "agentic-ai-autonomous-workflows-2027-guide",
+    title: "Agentic AI in 2027: How Autonomous AI Agents Are Replacing Chatbots (And How to Future-Proof Your Career)",
+    description: "Why late 2026 marked the end of the simple chat-prompt era: how autonomous multi-step AI agents work, the Shadow AI governance crisis, the Productivity Paradox, and the skills that keep humans indispensable.",
+    category: "AI & Technology",
+    href: "/blog/agentic-ai-autonomous-workflows-2027-guide",
+    readingTime: "9 min read",
+    date: "Dec 8, 2026",
+  },
+  {
+    id: "year-end-financial-checklist-tax-and-wealth-moves-2026",
+    title: "Year-End Money Checklist 2026: 9 High-Impact Financial Moves to Make Before January 1",
+    description: "Don't leave free money on the table this December: maximize tax-advantaged accounts, audit silent subscription and bank-fee leaks, harvest tax losses, rebalance your portfolio, and lock in 2027 wealth automation.",
+    category: "Personal Finance",
+    href: "/blog/year-end-financial-checklist-tax-and-wealth-moves-2026",
+    readingTime: "8 min read",
+    date: "Dec 8, 2026",
+  },
+  {
     id: "why-the-first-100k-is-the-hardest-math-of-compounding-guide",
     title: "The First $100,000 Is the Hardest: The Mathematical Truth of Compounding, the Crossover Point, and How to Build Wealth in 2026",
     description: "An in-depth financial breakdown of Charlie Munger's famous $100,000 rule: why the first $100k requires 7.8 years of brutal effort, why the second $100k arrives in just 3.2 years, the mathematics of the 'Crossover Point', the 4-phase wealth engine, and interactive simulation formulas.",

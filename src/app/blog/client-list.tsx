@@ -13,6 +13,8 @@ type BlogPost = {
   href: string;
   date: string;
   readingTime: string;
+  heroImage?: string;
+  imageAlt?: string;
 };
 
 export function BlogListClient({ initialPosts }: { initialPosts: BlogPost[] }) {
@@ -82,8 +84,19 @@ export function BlogListClient({ initialPosts }: { initialPosts: BlogPost[] }) {
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
           {filteredPosts.map(post => (
             <Link key={post.id} href={post.href} className="group block">
-              <Card className="h-full hover:border-primary/50 hover:shadow-md transition-all flex flex-col bg-background">
-                <CardContent className="p-6 flex flex-col h-full justify-between">
+              <Card className="h-full hover:border-primary/50 hover:shadow-md transition-all flex flex-col bg-background overflow-hidden">
+                {post.heroImage && (
+                  <div className="aspect-video w-full overflow-hidden border-b border-border bg-muted">
+                    {/* eslint-disable-next-line @next/next/no-img-element */}
+                    <img
+                      src={post.heroImage}
+                      alt={post.imageAlt || post.title}
+                      className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy"
+                    />
+                  </div>
+                )}
+                <CardContent className="p-6 flex flex-col flex-1 justify-between">
                   <div>
                     <div className="flex items-center gap-3 mb-4 text-sm text-secondary-text font-medium">
                       <span className="text-primary bg-primary/10 px-2 py-0.5 rounded text-xs uppercase tracking-wider">{post.category}</span>
