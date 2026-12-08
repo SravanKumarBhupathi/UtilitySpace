@@ -1,7 +1,7 @@
 import { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Exam Tools – Photo, Signature & Document Preparation | UtilitySpace',
+  title: 'Exam Tools – Photo, Signature & Document Preparation',
   description:
     'Officially verified photo, signature, and document preparation tools for SSC, Railway (RRB), Banking (IBPS, SBI), State PSC, and All India exams. 100% free and client-side private.',
   alternates: {

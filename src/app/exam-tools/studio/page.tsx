@@ -57,6 +57,10 @@ function ExamStudioContent() {
 
   const initialExamId = searchParams.get('exam') || '';
   const initialDocType = (searchParams.get('type') as 'photo' | 'signature') || 'photo';
+  const initialWidthParam = searchParams.get('w');
+  const initialHeightParam = searchParams.get('h');
+  const initialMinKBParam = searchParams.get('minKB');
+  const initialMaxKBParam = searchParams.get('maxKB');
 
   // Mode: preset or custom
   const [selectedExamId, setSelectedExamId] = useState<string>(initialExamId);
@@ -67,11 +71,11 @@ function ExamStudioContent() {
   const [dpi, setDpi] = useState<number>(200);
 
   // Custom dimensions state
-  const [widthVal, setWidthVal] = useState<string>('350');
-  const [heightVal, setHeightVal] = useState<string>('450');
+  const [widthVal, setWidthVal] = useState<string>(initialWidthParam || '350');
+  const [heightVal, setHeightVal] = useState<string>(initialHeightParam || '450');
   const [lockAspect, setLockAspect] = useState<boolean>(true);
-  const [minKBVal, setMinKBVal] = useState<string>('20');
-  const [maxKBVal, setMaxKBVal] = useState<string>('50');
+  const [minKBVal, setMinKBVal] = useState<string>(initialMinKBParam || '20');
+  const [maxKBVal, setMaxKBVal] = useState<string>(initialMaxKBParam || '50');
   const [outputFormat, setOutputFormat] = useState<'image/jpeg' | 'image/png' | 'image/webp' | 'application/pdf'>('image/jpeg');
 
   // Photo Name and Date Overlay
