@@ -72,6 +72,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/student/citation-generator',
     '/tools/student/flashcard-maker',
     '/tools/student/essay-analyzer',
+    // File Tools
+    '/tools/files/zip-creator-extractor',
+    '/tools/files/file-checksum-verifier',
+    '/tools/files/file-inspector',
+    '/tools/files/duplicate-file-finder',
     // Calculators
     '/calculators/age',
     '/calculators/attendance',

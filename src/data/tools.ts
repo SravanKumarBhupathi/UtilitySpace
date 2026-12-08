@@ -404,4 +404,43 @@ export const tools: Item[] = [
     icon: "FileText",
     status: "active",
   },
+
+  // Files
+  {
+    id: "zip-creator-extractor",
+    title: "ZIP Creator & Extractor",
+    description: "Create compressed .ZIP archives or extract existing ZIP files locally in your browser.",
+    category: "Files",
+    href: "/tools/files/zip-creator-extractor",
+    icon: "Archive",
+    status: "active",
+    isPopular: true,
+  },
+  {
+    id: "file-checksum-verifier",
+    title: "File Checksum Verifier",
+    description: "Compute SHA-256, SHA-512, and SHA-1 file hashes locally and verify integrity.",
+    category: "Files",
+    href: "/tools/files/file-checksum-verifier",
+    icon: "ShieldCheck",
+    status: "active",
+  },
+  {
+    id: "file-inspector",
+    title: "File Magic Bytes Inspector",
+    description: "Inspect real binary signatures, MIME types, and exact sizes without uploading.",
+    category: "Files",
+    href: "/tools/files/file-inspector",
+    icon: "FileSearch",
+    status: "active",
+  },
+  {
+    id: "duplicate-file-finder",
+    title: "Duplicate File Finder",
+    description: "Scan multiple files with SHA-256 content hashing to find exact duplicates.",
+    category: "Files",
+    href: "/tools/files/duplicate-file-finder",
+    icon: "CopyCheck",
+    status: "active",
+  },
 ];
