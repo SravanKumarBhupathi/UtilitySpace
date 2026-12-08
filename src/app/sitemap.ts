@@ -67,6 +67,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/pdf/merger',
     '/tools/pdf/rotate-pages',
     '/tools/pdf/splitter',
+    // Student Tools
+    '/tools/student/pomodoro-timer',
+    '/tools/student/citation-generator',
+    '/tools/student/flashcard-maker',
+    '/tools/student/essay-analyzer',
     // Calculators
     '/calculators/age',
     '/calculators/attendance',
