@@ -30,6 +30,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/image/cropper',
     '/tools/image/rotate-flip',
     '/tools/image/inspector',
+    '/tools/image/favicon-generator',
     // Text Tools
     '/tools/text/case-converter',
     '/tools/text/character-analyzer',
@@ -42,6 +43,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/text/sort-lines',
     '/tools/text/text-compare',
     '/tools/text/word-counter',
+    '/tools/text/markdown-editor',
     // Developer Tools
     '/tools/developer/base64',
     '/tools/developer/hash-generator',
@@ -72,11 +74,13 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/tools/student/citation-generator',
     '/tools/student/flashcard-maker',
     '/tools/student/essay-analyzer',
+    '/tools/student/unit-converter',
     // File Tools
     '/tools/files/zip-creator-extractor',
     '/tools/files/file-checksum-verifier',
     '/tools/files/file-inspector',
     '/tools/files/duplicate-file-finder',
+    '/tools/files/invoice-generator',
     // Calculators
     '/calculators/age',
     '/calculators/attendance',

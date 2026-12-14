@@ -13,9 +13,20 @@ import {
   CheckCircle2,
   FileText,
   Image as ImageIcon,
+  Receipt,
 } from "lucide-react";
 
 const FILE_UTILITIES = [
+  {
+    id: "invoice-generator",
+    title: "Free PDF Invoice Generator",
+    description:
+      "Create crisp, watermark-free A4 PDF invoices for freelance work and small business billing with tax, discount, and multi-currency support.",
+    href: "/tools/files/invoice-generator",
+    badge: "Business & Billing",
+    icon: Receipt,
+    accent: "bg-orange-500/10 text-orange-600",
+  },
   {
     id: "zip-creator-extractor",
     title: "ZIP Archive Creator & Extractor",

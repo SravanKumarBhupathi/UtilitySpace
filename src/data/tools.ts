@@ -99,6 +99,16 @@ export const tools: Item[] = [
     icon: "Image",
     status: "active",
   },
+  {
+    id: "favicon-generator",
+    title: "Favicon & App Icon Generator",
+    description: "Generate website favicons, Apple Touch icons, and PWA icon ZIPs with live browser tab preview.",
+    category: "Images",
+    href: "/tools/image/favicon-generator",
+    icon: "Image",
+    status: "active",
+    isPopular: true,
+  },
 
   // Text
   {
@@ -404,8 +414,38 @@ export const tools: Item[] = [
     icon: "FileText",
     status: "active",
   },
+  {
+    id: "unit-converter",
+    title: "All-in-One Unit Converter",
+    description: "Convert Length, Weight, Temperature, Area, Volume, Speed, and Digital Storage instantly.",
+    category: "Student",
+    href: "/tools/student/unit-converter",
+    icon: "Ruler",
+    status: "active",
+    isPopular: true,
+  },
+  {
+    id: "markdown-editor",
+    title: "Markdown Editor & HTML Exporter",
+    description: "Write Markdown with live split-screen preview and export clean HTML or .md files.",
+    category: "Text",
+    href: "/tools/text/markdown-editor",
+    icon: "FileText",
+    status: "active",
+    isPopular: true,
+  },
 
   // Files
+  {
+    id: "invoice-generator",
+    title: "Free PDF Invoice Generator",
+    description: "Create and download clean A4 PDF invoices for freelance and business billing locally.",
+    category: "Files",
+    href: "/tools/files/invoice-generator",
+    icon: "Receipt",
+    status: "active",
+    isPopular: true,
+  },
   {
     id: "zip-creator-extractor",
     title: "ZIP Creator & Extractor",

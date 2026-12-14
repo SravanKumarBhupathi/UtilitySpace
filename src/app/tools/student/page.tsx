@@ -61,6 +61,12 @@ const STUDENT_UTILITIES = [
 
 const ACADEMIC_COMPANIONS = [
   {
+    title: "All-in-One Unit Converter",
+    description: "Convert Length, Weight, Temp, Area, Volume, Speed, and Data Storage.",
+    href: "/tools/student/unit-converter",
+    icon: Calculator,
+  },
+  {
     title: "GPA Calculator",
     description: "Calculate semester Grade Point Average with custom course credits.",
     href: "/calculators/gpa",
