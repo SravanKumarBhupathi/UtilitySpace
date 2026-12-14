@@ -2,6 +2,33 @@ import { Article } from "./types";
 
 export const blogPosts: Article[] = [
   {
+    id: "doom-spending-revenge-saving-no-buy-2027-moneymaxxing-guide",
+    title: "Doom Spending vs. Revenge Saving: How to Master 'Moneymaxxing' & the No-Buy 2027 Challenge Without Burnout",
+    description: "Why personal finance split into two viral movements in late 2026: escaping Buy Now, Pay Later (BNPL) debt traps, building a realistic No-Buy 2027 plan, and optimizing every dollar of cash flow.",
+    category: "Personal Finance",
+    href: "/blog/doom-spending-revenge-saving-no-buy-2027-moneymaxxing-guide",
+    readingTime: "8 min read",
+    date: "Dec 14, 2026",
+  },
+  {
+    id: "ai-gadget-hacking-reclaim-smart-devices-right-to-repair-2027",
+    title: "The 'AI Gadget Hacking' Movement: Why Consumers Are Using AI to Strip Ads & Reclaim Smart Devices",
+    description: "Fed up with forced updates, ad-bloated smart TVs, and subscription-locked hardware? Inside the late-2026 wave of AI-assisted reverse engineering, local firmware privacy, and safety rules.",
+    category: "AI & Technology",
+    href: "/blog/ai-gadget-hacking-reclaim-smart-devices-right-to-repair-2027",
+    readingTime: "8 min read",
+    date: "Dec 14, 2026",
+  },
+  {
+    id: "tech-fluent-domain-expert-hybrid-career-skills-2027",
+    title: "The 'Tech-Fluent Domain Expert': Why Hybrid Skills Beat Single-Track Careers in 2027",
+    description: "Why employers in 2027 prioritize professionals who pair domain judgment (finance, ops, marketing) with data and AI workflow fluency—plus a 90-day roadmap to build your hybrid edge.",
+    category: "Career & Skills",
+    href: "/blog/tech-fluent-domain-expert-hybrid-career-skills-2027",
+    readingTime: "8 min read",
+    date: "Dec 14, 2026",
+  },
+  {
     id: "agentic-ai-autonomous-workflows-2027-guide",
     title: "Agentic AI in 2027: How Autonomous AI Agents Are Replacing Chatbots (And How to Future-Proof Your Career)",
     description: "Why late 2026 marked the end of the simple chat-prompt era: how autonomous multi-step AI agents work, the Shadow AI governance crisis, the Productivity Paradox, and the skills that keep humans indispensable.",
