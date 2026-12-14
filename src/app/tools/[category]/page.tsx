@@ -3,7 +3,7 @@ import { tools, toolCategories } from "@/data";
 import { notFound } from "next/navigation";
 import Link from "next/link";
 import { Card, CardContent } from "@/components/ui/card";
-import { FileText, Image as ImageIcon, Type, Code, GraduationCap, Files, Barcode, FileSpreadsheet, Palette, QrCode, Lock } from "lucide-react";
+import { FileText, Image as ImageIcon, Type, Code, GraduationCap, Files, Barcode, FileSpreadsheet, Palette, QrCode, Lock, FileImage } from "lucide-react";
 import { ChevronRight } from "lucide-react";
 
 export function generateStaticParams() {
@@ -55,6 +55,7 @@ const getIcon = (name: string, className?: string) => {
     Palette: <Palette className={className} />,
     QrCode: <QrCode className={className} />,
     Lock: <Lock className={className} />,
+    FileImage: <FileImage className={className} />,
   };
   return icons[name] || <FileText className={className} />;
 };
@@ -75,7 +76,9 @@ export default async function CategoryPage({
   }
 
   const categoryTools = tools.filter(
-    (t) => t.category.toLowerCase() === categoryParam.toLowerCase()
+    (t) =>
+      t.category.toLowerCase() === categoryParam.toLowerCase() ||
+      (categoryParam.toLowerCase() === "images" && t.id === "image-to-pdf")
   );
 
   return (
